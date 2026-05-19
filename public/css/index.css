@@ -115,7 +115,7 @@ transform: translateY(-9px) rotate(-45deg);
       rgba(0, 0, 0, 0.6),
       rgba(0, 0, 0, 0.6)
     ),
-    url('../../images/back2.webp') center/cover no-repeat;
+    url('../images/back2.webp') center/cover no-repeat;
 
   display: flex;
   align-items: center;
